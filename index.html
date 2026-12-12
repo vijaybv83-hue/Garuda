@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Garuda, a transport game for blind and partially sighted players</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 18px;
+      line-height: 1.65;
+      color: #17212b;
+      background: #fff;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    a { color: #0645ad; text-decoration-thickness: 0.12em; text-underline-offset: 0.18em; }
+    a:hover { color: #002b70; text-decoration-thickness: 0.18em; }
+    a:focus-visible {
+      outline: 3px solid #111;
+      outline-offset: 3px;
+      box-shadow: 0 0 0 6px #ffd166;
+      border-radius: 2px;
+    }
+    .skip-link {
+      position: absolute;
+      inset-block-start: 0.5rem;
+      inset-inline-start: 0.5rem;
+      z-index: 1;
+      padding: 0.75rem 1rem;
+      background: #fff;
+      color: #17212b;
+      transform: translateY(-180%);
+    }
+    .skip-link:focus { transform: translateY(0); }
+    header, main, footer { width: min(100% - 2rem, 70ch); margin-inline: auto; }
+    header { padding-block: 2rem 0.5rem; }
+    main { padding-block: 0.5rem 2rem; }
+    footer { padding-block: 1.25rem 2rem; border-top: 2px solid #59636e; }
+    h1, h2 { line-height: 1.2; }
+    h1 { margin-block: 0.25rem 1rem; font-size: 2.25rem; }
+    h2 { margin-block: 2rem 0.75rem; font-size: 1.55rem; }
+    p, ul { margin-block: 0.75rem 1rem; }
+    ul { padding-inline-start: 1.5rem; }
+    li { padding-inline-start: 0.2rem; margin-block: 0.4rem; }
+    .download { margin-block: 1.25rem 0.5rem; }
+    .download a {
+      display: inline-block;
+      max-width: 100%;
+      padding: 0.85rem 1.1rem;
+      border: 2px solid #063b69;
+      border-radius: 0.3rem;
+      background: #063b69;
+      color: #fff;
+      font-weight: 700;
+    }
+    .download a:hover { background: #002b50; color: #fff; }
+    .free-note { margin-block-start: 0; }
+    @media (max-width: 24rem) {
+      header, main, footer { width: min(100% - 1.5rem, 70ch); }
+      h1 { font-size: 2rem; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header>
+    <h1>Garuda</h1>
+  </header>
+  <main id="main-content">
+    <p>Garuda is a free transport game made for blind and partially sighted players. You choose a vehicle, choose whether to drive or ride as a passenger, pick where to start and where to go, and then travel. The game speaks everything as it happens: what is on the screen, what is coming next, and what to do.</p>
+
+    <p class="download"><a href="https://github.com/vijaybv83-hue/Garuda/releases/latest">Download Garuda for Android</a></p>
+    <p class="free-note">Free. No ads, no in-app purchases, nothing to pay for.</p>
+
+    <section aria-labelledby="vehicles-heading">
+      <h2 id="vehicles-heading">The vehicles</h2>
+      <ul>
+        <li>Car, drive or ride between 63 Indian cities.</li>
+        <li>Bike, ride a motorbike between the same cities.</li>
+        <li>Train, drive a train across Karnataka.</li>
+        <li>Metro, ride or drive Namma Metro in Bengaluru.</li>
+        <li>Bus, drive a city bus with bus stops.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="play-heading">
+      <h2 id="play-heading">How you play</h2>
+      <ul>
+        <li>Swipe up to speed up.</li>
+        <li>Swipe down to slow down.</li>
+        <li>Swipe left and right to change lane.</li>
+        <li>Tap the middle for your status.</li>
+        <li>Tap the top right corner for the horn.</li>
+      </ul>
+      <p>The app speaks with its own voice, and TalkBack can read its menus, so it works with or without a screen reader.</p>
+      <p>If you would rather not drive, passenger mode lets you ride along and hear the journey.</p>
+    </section>
+
+    <section aria-labelledby="install-heading">
+      <h2 id="install-heading">Installing it</h2>
+      <ul>
+        <li>It installs from an APK file, not from the Play Store.</li>
+        <li>Android will ask to allow installing from this source, once.</li>
+        <li>It needs Android 5.0 or newer, and a text to speech voice installed on the phone.</li>
+        <li>About 19 MB.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="updates-heading">
+      <h2 id="updates-heading">Updates</h2>
+      <p>New versions are posted on the Telegram channel tecfor_vi.</p>
+    </section>
+  </main>
+  <footer>
+    <p>Garuda is made by Vijay.</p>
+    <p><a href="https://github.com/vijaybv83-hue/Garuda">Visit the Garuda GitHub repository</a></p>
+  </footer>
+</body>
+</html>
