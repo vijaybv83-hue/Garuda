@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Report a problem</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 18px;
+      line-height: 1.65;
+      color: #17212b;
+      background: #fff;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    a { color: #0645ad; text-decoration-thickness: 0.12em; text-underline-offset: 0.18em; }
+    a:hover { color: #002b70; text-decoration-thickness: 0.18em; }
+    a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
+      outline: 3px solid #111;
+      outline-offset: 3px;
+      box-shadow: 0 0 0 6px #ffd166;
+      border-radius: 2px;
+    }
+    .skip-link {
+      position: absolute;
+      inset-block-start: 0.5rem;
+      inset-inline-start: 0.5rem;
+      z-index: 1;
+      padding: 0.75rem 1rem;
+      background: #fff;
+      color: #17212b;
+      transform: translateY(-180%);
+    }
+    .skip-link:focus { transform: translateY(0); }
+    header, main, footer { width: min(100% - 2rem, 70ch); margin-inline: auto; }
+    header { padding-block: 2rem 0.5rem; }
+    main { padding-block: 0.5rem 2rem; }
+    footer { padding-block: 1.25rem 2rem; border-top: 2px solid #59636e; }
+    h1, h2 { line-height: 1.2; }
+    h1 { margin-block: 0.25rem 1rem; font-size: 2.25rem; }
+    h2 { margin-block: 2rem 0.75rem; font-size: 1.55rem; }
+    p, ul { margin-block: 0.75rem 1rem; }
+    ul { padding-inline-start: 1.5rem; }
+    label { display: block; margin-block: 1rem 0.25rem; font-weight: 700; }
+    input, textarea {
+      display: block;
+      width: 100%;
+      max-width: 100%;
+      padding: 0.7rem;
+      border: 2px solid #394653;
+      border-radius: 0.25rem;
+      background: #fff;
+      color: #17212b;
+      font: inherit;
+    }
+    textarea { min-height: 9rem; resize: vertical; }
+    .hint { margin-block: 0.25rem 0.75rem; }
+    button {
+      min-height: 3rem;
+      padding: 0.75rem 1rem;
+      border: 2px solid #063b69;
+      border-radius: 0.3rem;
+      background: #063b69;
+      color: #fff;
+      font: inherit;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    button:hover { background: #002b50; }
+    @media (max-width: 24rem) {
+      header, main, footer { width: min(100% - 1.5rem, 70ch); }
+      h1 { font-size: 2rem; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header>
+    <h1>Report a problem</h1>
+  </header>
+  <main id="main-content">
+    <p>If something in Garuda is not working, tell us here and we will look at it.</p>
+
+    <section aria-labelledby="form-heading">
+      <h2 id="form-heading">The form</h2>
+      <form action="mailto:vijaybv83@gmail.com" method="post" enctype="text/plain">
+        <label for="first-name">First name</label>
+        <input id="first-name" name="First name" type="text" autocomplete="given-name" required>
+
+        <label for="last-name">Last name</label>
+        <input id="last-name" name="Last name" type="text" autocomplete="family-name" required>
+
+        <label for="email-address">Email address</label>
+        <input id="email-address" name="Email address" type="email" inputmode="email" autocomplete="email" required>
+
+        <label for="phone-number">Phone number</label>
+        <input id="phone-number" name="Phone number" type="tel" inputmode="tel" autocomplete="tel" required>
+        <p class="hint">Include your country code.</p>
+
+        <label for="what-went-wrong">What went wrong</label>
+        <textarea id="what-went-wrong" name="What went wrong" rows="6" required></textarea>
+        <p class="hint">Tell us what you were doing and what happened.</p>
+
+        <p>Pressing send will open your email app with these details filled in. You still need to press send there.</p>
+        <button type="submit">Send the report</button>
+      </form>
+    </section>
+
+    <section aria-labelledby="other-heading">
+      <h2 id="other-heading">Other ways to reach us</h2>
+      <ul>
+        <li><a href="mailto:vijaybv83@gmail.com">Write to us by email</a></li>
+        <li><a href="https://wa.me/919110418394">Contact us on WhatsApp</a></li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    <p><a href="https://vijaybv83-hue.github.io/Garuda/">Back to the Garuda page</a></p>
+  </footer>
+</body>
+</html>
