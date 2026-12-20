@@ -14,9 +14,11 @@ Nothing in the app needs an account, and nothing is sent anywhere.
 
 ## Download
 
-The latest version is Garuda 1.31, on the Releases page of this repository:
+The latest version is Garuda 1.38, on the Releases page of this repository:
 
-- `Garuda-v1.31-8f3c19b4.apk` is the Android app.
+- `Garuda-v1.38-db3b88da.apk` is the Android app.
+
+Install it over an older version and Android updates the app in place; every release is signed with the same key.
 
 ## Installing on Android
 
